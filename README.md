@@ -91,7 +91,7 @@ Questions regarding the content/correctness of this example can be entered as Is
 ## 6. Release Notes<a name="step6"></a>
 | Version | Description / Update                           | Date                        |
 |:-------:|------------------------------------------------|----------------------------:|
- 1.0     |  Initial release on Application Code Hub for both CLI and GUI      | July 30<sup>th</sup> 2025 |  
+ 1.0     |  Initial release on Application Code Hub for both CLI and GUI      | Sept 12<sup>th</sup> 2025 |  
 
 
 
